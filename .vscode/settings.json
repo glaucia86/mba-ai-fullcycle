@@ -22,5 +22,6 @@
         "comments": true,
         "strings": true
     },
-    "editor.suggestOnTriggerCharacters": true
+    "editor.suggestOnTriggerCharacters": true,
+    "xml.workspaceIndex.enabled": true
 }

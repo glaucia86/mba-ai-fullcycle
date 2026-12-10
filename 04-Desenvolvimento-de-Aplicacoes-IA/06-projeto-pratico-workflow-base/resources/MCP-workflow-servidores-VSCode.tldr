@@ -1,0 +1,869 @@
+{
+	"tldrawFileFormatVersion": 1,
+	"schema": {
+		"schemaVersion": 2,
+		"sequences": {
+			"com.tldraw.store": 5,
+			"com.tldraw.asset": 1,
+			"com.tldraw.camera": 1,
+			"com.tldraw.document": 2,
+			"com.tldraw.instance": 26,
+			"com.tldraw.instance_page_state": 5,
+			"com.tldraw.page": 1,
+			"com.tldraw.instance_presence": 6,
+			"com.tldraw.pointer": 1,
+			"com.tldraw.shape": 4,
+			"com.tldraw.user": 1,
+			"com.tldraw.asset.image": 6,
+			"com.tldraw.asset.video": 5,
+			"com.tldraw.asset.bookmark": 2,
+			"com.tldraw.shape.group": 0,
+			"com.tldraw.shape.text": 4,
+			"com.tldraw.shape.bookmark": 4,
+			"com.tldraw.shape.draw": 5,
+			"com.tldraw.shape.geo": 14,
+			"com.tldraw.shape.note": 15,
+			"com.tldraw.shape.line": 5,
+			"com.tldraw.shape.frame": 1,
+			"com.tldraw.shape.arrow": 8,
+			"com.tldraw.shape.highlight": 4,
+			"com.tldraw.shape.embed": 4,
+			"com.tldraw.shape.image": 7,
+			"com.tldraw.shape.video": 6,
+			"com.tldraw.binding.arrow": 1
+		}
+	},
+	"records": [
+		{
+			"name": "",
+			"color": "#E34BA9",
+			"imageUrl": "",
+			"meta": {},
+			"id": "user:XZhmsQNNs1AWCCod_snFI",
+			"typeName": "user"
+		},
+		{
+			"x": 0,
+			"y": 0,
+			"lastActivityTimestamp": 0,
+			"meta": {},
+			"id": "pointer:pointer",
+			"typeName": "pointer"
+		},
+		{
+			"id": "shape:context7",
+			"typeName": "shape",
+			"type": "geo",
+			"parentId": "page:page",
+			"index": "aB",
+			"x": 890,
+			"y": 150,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"geo": "rectangle",
+				"w": 245,
+				"h": 80,
+				"color": "orange",
+				"labelColor": "black",
+				"fill": "solid",
+				"dash": "draw",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Context7 MCP"
+								}
+							]
+						}
+					]
+				},
+				"url": "",
+				"growY": 0,
+				"scale": 1,
+				"flipX": false,
+				"flipY": false
+			}
+		},
+		{
+			"id": "shape:claude-code",
+			"typeName": "shape",
+			"type": "geo",
+			"parentId": "page:page",
+			"index": "aA",
+			"x": 365,
+			"y": 350,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"geo": "rectangle",
+				"w": 200,
+				"h": 80,
+				"color": "light-violet",
+				"labelColor": "black",
+				"fill": "solid",
+				"dash": "draw",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Claude Code"
+								}
+							]
+						}
+					]
+				},
+				"url": "",
+				"growY": 0,
+				"scale": 1,
+				"flipX": false,
+				"flipY": false
+			}
+		},
+		{
+			"id": "shape:generated-code",
+			"typeName": "shape",
+			"type": "arrow",
+			"parentId": "page:page",
+			"index": "a8",
+			"x": 500,
+			"y": 430,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"kind": "arc",
+				"labelColor": "black",
+				"color": "black",
+				"fill": "none",
+				"dash": "dashed",
+				"size": "m",
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"font": "draw",
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 350,
+					"y": 195
+				},
+				"bend": 0,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "generates code"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "informed by both"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "MCPs"
+								}
+							]
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"scale": 1,
+				"elbowMidPoint": 0.5
+			}
+		},
+		{
+			"x": 33.73684445291161,
+			"y": 265.09259951705053,
+			"z": 0.7249173838186336,
+			"meta": {},
+			"id": "camera:page:page",
+			"typeName": "camera"
+		},
+		{
+			"id": "shape:code",
+			"typeName": "shape",
+			"type": "geo",
+			"parentId": "page:page",
+			"index": "aF",
+			"x": 850,
+			"y": 560,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"geo": "rectangle",
+				"w": 330,
+				"h": 130,
+				"color": "green",
+				"labelColor": "black",
+				"fill": "solid",
+				"dash": "draw",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Entities, Services,"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Migrations, DTOs"
+								}
+							]
+						}
+					]
+				},
+				"url": "",
+				"growY": 0,
+				"scale": 1,
+				"flipX": false,
+				"flipY": false
+			}
+		},
+		{
+			"id": "shape:library-docs",
+			"typeName": "shape",
+			"type": "geo",
+			"parentId": "page:page",
+			"index": "aD",
+			"x": 1320,
+			"y": 110,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"geo": "rectangle",
+				"w": 300,
+				"h": 160,
+				"color": "blue",
+				"labelColor": "black",
+				"fill": "solid",
+				"dash": "draw",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "NestJS, TypeORM,"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Next.js, Jest..."
+								}
+							]
+						}
+					]
+				},
+				"url": "",
+				"growY": 0,
+				"scale": 1,
+				"flipX": false,
+				"flipY": false
+			}
+		},
+		{
+			"id": "shape:context7-docs",
+			"typeName": "shape",
+			"type": "arrow",
+			"parentId": "page:page",
+			"index": "a5",
+			"x": 1135,
+			"y": 190,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"kind": "arc",
+				"labelColor": "black",
+				"color": "black",
+				"fill": "none",
+				"dash": "solid",
+				"size": "m",
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"font": "draw",
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 185,
+					"y": 0
+				},
+				"bend": 0,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "fetch docs"
+								}
+							]
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"scale": 1,
+				"elbowMidPoint": 0.5
+			}
+		},
+		{
+			"id": "shape:context7-call",
+			"typeName": "shape",
+			"type": "arrow",
+			"parentId": "page:page",
+			"index": "a4",
+			"x": 500,
+			"y": 350,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"kind": "arc",
+				"labelColor": "black",
+				"color": "black",
+				"fill": "none",
+				"dash": "solid",
+				"size": "m",
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"font": "draw",
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 390,
+					"y": -160
+				},
+				"bend": 0,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "resolve-library-id"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "query-docs"
+								}
+							]
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"scale": 1,
+				"elbowMidPoint": 0.5
+			}
+		},
+		{
+			"editingShapeId": null,
+			"croppingShapeId": null,
+			"selectedShapeIds": [
+				"shape:prompt"
+			],
+			"hoveredShapeId": null,
+			"erasingShapeIds": [],
+			"hintingShapeIds": [],
+			"focusedGroupId": null,
+			"meta": {},
+			"id": "instance_page_state:page:page",
+			"pageId": "page:page",
+			"typeName": "instance_page_state"
+		},
+		{
+			"id": "shape:docker-postgres",
+			"typeName": "shape",
+			"type": "geo",
+			"parentId": "page:page",
+			"index": "aE",
+			"x": 1320,
+			"y": 320,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"geo": "rectangle",
+				"w": 300,
+				"h": 140,
+				"color": "blue",
+				"labelColor": "black",
+				"fill": "solid",
+				"dash": "draw",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Docker"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "PostgreSQL"
+								}
+							]
+						}
+					]
+				},
+				"url": "",
+				"growY": 0,
+				"scale": 1,
+				"flipX": false,
+				"flipY": false
+			}
+		},
+		{
+			"id": "shape:developer",
+			"typeName": "shape",
+			"type": "geo",
+			"parentId": "page:page",
+			"index": "a9",
+			"x": 34.89369498580595,
+			"y": 350.2759103471593,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"geo": "rectangle",
+				"w": 175,
+				"h": 80,
+				"color": "light-blue",
+				"labelColor": "black",
+				"fill": "solid",
+				"dash": "draw",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Developer"
+								}
+							]
+						}
+					]
+				},
+				"url": "",
+				"growY": 0,
+				"scale": 1,
+				"flipX": false,
+				"flipY": false
+			}
+		},
+		{
+			"id": "shape:postgres-sql",
+			"typeName": "shape",
+			"type": "arrow",
+			"parentId": "page:page",
+			"index": "a7",
+			"x": 1135,
+			"y": 390,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"kind": "arc",
+				"labelColor": "black",
+				"color": "black",
+				"fill": "none",
+				"dash": "solid",
+				"size": "m",
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"font": "draw",
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 185,
+					"y": 0
+				},
+				"bend": 0,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "SQL"
+								}
+							]
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"scale": 1,
+				"elbowMidPoint": 0.5
+			}
+		},
+		{
+			"id": "shape:postgres-call",
+			"typeName": "shape",
+			"type": "arrow",
+			"parentId": "page:page",
+			"index": "a6",
+			"x": 565,
+			"y": 390,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"kind": "arc",
+				"labelColor": "black",
+				"color": "black",
+				"fill": "none",
+				"dash": "solid",
+				"size": "m",
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"font": "draw",
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 325,
+					"y": 0
+				},
+				"bend": 0,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "introspect schema"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "run queries"
+								}
+							]
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"scale": 1,
+				"elbowMidPoint": 0.5
+			}
+		},
+		{
+			"id": "page:page",
+			"typeName": "page",
+			"name": "Workflow do MCP no projeto",
+			"index": "a1",
+			"meta": {}
+		},
+		{
+			"id": "document:document",
+			"typeName": "document",
+			"gridSize": 10,
+			"name": "Workflow dos servidores MCP no projeto",
+			"meta": {}
+		},
+		{
+			"followingUserId": null,
+			"opacityForNextShape": 1,
+			"stylesForNextShape": {},
+			"brush": null,
+			"scribbles": [],
+			"cursor": {
+				"type": "grabbing",
+				"rotation": 0
+			},
+			"isFocusMode": false,
+			"exportBackground": true,
+			"isDebugMode": false,
+			"isToolLocked": false,
+			"screenBounds": {
+				"x": 0,
+				"y": 0,
+				"w": 1182.4000244140625,
+				"h": 742.4000244140625
+			},
+			"insets": [
+				false,
+				false,
+				true,
+				false
+			],
+			"zoomBrush": null,
+			"isGridMode": false,
+			"isPenMode": false,
+			"chatMessage": "",
+			"isChatting": false,
+			"highlightedUserIds": [],
+			"isFocused": true,
+			"devicePixelRatio": 1.25,
+			"isCoarsePointer": false,
+			"isHoveringCanvas": true,
+			"openMenus": [],
+			"isChangingStyle": false,
+			"isReadonly": false,
+			"meta": {},
+			"duplicateProps": null,
+			"cameraState": "idle",
+			"id": "instance:instance",
+			"currentPageId": "page:page",
+			"typeName": "instance"
+		},
+		{
+			"meta": {},
+			"id": "binding:-4xw2AG4g6yBpLz0AYnQx",
+			"type": "arrow",
+			"fromId": "shape:prompt",
+			"toId": "shape:claude-code",
+			"props": {
+				"isPrecise": true,
+				"isExact": false,
+				"normalizedAnchor": {
+					"x": 0.06657814716858582,
+					"y": 0.5036990117097886
+				},
+				"snap": "none",
+				"terminal": "end"
+			},
+			"typeName": "binding"
+		},
+		{
+			"id": "shape:prompt",
+			"typeName": "shape",
+			"type": "arrow",
+			"parentId": "page:page",
+			"index": "aANpbV",
+			"x": 235,
+			"y": 390,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"kind": "arc",
+				"labelColor": "black",
+				"color": "black",
+				"fill": "none",
+				"dash": "solid",
+				"size": "m",
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"font": "draw",
+				"start": {
+					"x": -24.002726772569247,
+					"y": 0.27591034715931073
+				},
+				"end": {
+					"x": 130,
+					"y": 0
+				},
+				"bend": 0.929088078996154,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "prompt"
+								}
+							]
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"scale": 1,
+				"elbowMidPoint": 0.5
+			}
+		},
+		{
+			"id": "shape:postgres-mcp",
+			"typeName": "shape",
+			"type": "geo",
+			"parentId": "page:page",
+			"index": "aC",
+			"x": 890,
+			"y": 350,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"geo": "rectangle",
+				"w": 245,
+				"h": 80,
+				"color": "orange",
+				"labelColor": "black",
+				"fill": "solid",
+				"dash": "draw",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "PostgreSQL MCP"
+								}
+							]
+						}
+					]
+				},
+				"url": "",
+				"growY": 0,
+				"scale": 1,
+				"flipX": false,
+				"flipY": false
+			}
+		},
+		{
+			"id": "shape:title",
+			"typeName": "shape",
+			"type": "text",
+			"parentId": "page:page",
+			"index": "a2",
+			"x": 60,
+			"y": 22,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"props": {
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "Workflow do MCP no projeto"
+								}
+							]
+						}
+					]
+				},
+				"color": "orange",
+				"size": "xl",
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"w": 750,
+				"scale": 1
+			}
+		}
+	]
+}
